@@ -1,0 +1,46 @@
+.kanban {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.kanban-column {
+  flex: 1 0 14rem;
+  max-width: 22rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: rgba(127, 127, 127, 0.12);
+}
+
+.kanban-column > h2 {
+  margin: 0 0 0.75rem;
+  border: 0;
+  padding: 0;
+  font-size: 1rem;
+}
+
+.kanban-cards {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kanban-card {
+  margin: 0 0 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(127, 127, 127, 0.3);
+  border-radius: 6px;
+  background: Canvas;
+  color: CanvasText;
+  overflow-wrap: anywhere;
+}
+
+.kanban-card:last-child {
+  margin-bottom: 0;
+}
+
+.kanban-card-done {
+  opacity: 0.6;
+}
